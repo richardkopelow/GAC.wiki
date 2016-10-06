@@ -1,0 +1,1 @@
+The DNAEditor is a window in the Unity Editor that lets you create DNA files for characters.
